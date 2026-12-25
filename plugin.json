@@ -1,0 +1,7 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "x0.android-paste",
+	"version": "0.1.0",
+	"title": "Android image paste",
+	"description": "Lets screenshots and clipboard images be pasted into the composer on Firefox for Android, where JPEG clipboard images never reach the page's paste event."
+}

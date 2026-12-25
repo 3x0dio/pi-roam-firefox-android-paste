@@ -22,13 +22,13 @@ Text pastes, file pastes and other browsers are untouched.
 In Pi Roam, open **Plugins → Add plugin** and enter:
 
 ```text
-git:github.com/3x0dio/pi-android-paste
+git:github.com/3x0dio/pi-roam-firefox-android-paste
 ```
 
 Or from a terminal:
 
 ```sh
-pi-roam plugin install git:github.com/3x0dio/pi-android-paste --yes
+pi-roam plugin install git:github.com/3x0dio/pi-roam-firefox-android-paste --yes
 ```
 
 Then reload Pi Roam in Firefox on Android and tap the Screenshot chip in the keyboard clipboard again.
